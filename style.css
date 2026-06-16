@@ -1,0 +1,183 @@
+@import url('[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Playfair+Display:wght@700&display=swap)');
+
+:root {
+    --bg-color: #f4efe6;
+    --paper-color: #fdfbf7;
+    --text-dark: #3a2e26;
+    --green: #688a70;
+    --green-hover: #4e6b54;
+    --red-marker: #c45b4c;
+    --yellow-hl: #f0de88;
+    --border-color: #d8cec0;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-image: radial-gradient(#d8cec0 1px, transparent 1px);
+    background-size: 20px 20px; /* Punktmuster für den Cozy-Look */
+}
+
+h1, h2, h3 { font-family: 'Playfair Display', serif; }
+
+.hero {
+    background-color: var(--text-dark);
+    color: var(--bg-color);
+    padding: 60px 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.main-container {
+    max-width: 800px;
+    margin: -30px auto 40px;
+    padding: 0 20px;
+    position: relative;
+    z-index: 10;
+}
+
+/* Story Section & Polaroid */
+.story-section {
+    background: var(--paper-color);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.polaroid {
+    background: white;
+    padding: 10px 10px 20px 10px;
+    box-shadow: 2px 4px 10px rgba(0,0,0,0.1);
+    transform: rotate(-3deg);
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+}
+
+.polaroid-img-placeholder {
+    width: 200px;
+    height: 200px;
+    background-color: var(--border-color);
+    background-size: cover;
+    background-position: center;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--green);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    font-family: 'Nunito', sans-serif;
+}
+.btn-primary:hover { background-color: var(--green-hover); }
+
+/* Akten-Styling (Quiz) */
+.quiz-section {
+    background: var(--paper-color);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    border: 1px solid var(--border-color);
+}
+
+.akte-header {
+    border-bottom: 2px dashed var(--border-color);
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: var(--red-marker);
+}
+
+.dialog-box {
+    background: #eef3f0;
+    padding: 15px;
+    border-left: 4px solid var(--green);
+    border-radius: 0 8px 8px 0;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+/* Evidence Box (Bilder & SVG) */
+.evidence-box {
+    background: white;
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    margin-bottom: 25px;
+    text-align: center;
+    position: relative;
+}
+
+/* Interaktive Klick-Punkte für Bilder */
+.hotspot {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background: rgba(196, 91, 76, 0.4);
+    border: 2px dashed var(--red-marker);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.hotspot:hover { background: rgba(196, 91, 76, 0.8); }
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.option-btn {
+    background: white;
+    border: 2px solid var(--border-color);
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    text-align: left;
+    transition: 0.2s;
+    font-family: 'Nunito', sans-serif;
+}
+.option-btn:hover { border-color: var(--green); }
+.option-btn.correct { background: #eef3f0; border-color: var(--green); }
+.option-btn.wrong { background: #fbeeece; border-color: var(--red-marker); opacity: 0.6; }
+
+/* LERNBLOCK */
+.learning-card {
+    background: #fff;
+    border: 2px solid #e0d5c1;
+    border-top: 5px solid var(--green);
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.learning-card h4 {
+    margin-top: 0;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.learning-card h4::before { content: "📚"; }
+
+.checklist { list-style: none; padding: 0; }
+.checklist li { margin-bottom: 10px; background: var(--yellow-hl); padding: 5px 10px; display: inline-block; width: 100%; box-sizing: border-box; border-radius: 4px; }
+
+.hidden { display: none !important; }

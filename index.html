@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detective Nova - Fake News Mission</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>DIE AKTEN DER WAHRHEIT</h1>
+            <h2>Fakt oder Fake? Dein Detektiv-Instinkt ist gefragt!</h2>
+            <p>Unterstütze Detective Nova, untersuche Beweise und lerne, wie Desinformation funktioniert.</p>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- Story Intro -->
+        <section class="story-section" id="story-section">
+            <div class="polaroid">
+                <!-- Platzhalter für dein generiertes Nova-Bild -->
+                <div class="polaroid-img-placeholder" style="background-image: url('nova-intro.png');"></div>
+                <p>Detective Nova</p>
+            </div>
+            <div class="story-text">
+                <h3>Willkommen im Büro!</h3>
+                <p>Kaffee kocht schon. Wir haben ein Problem: Das Netz wird von gezielter Desinformation überflutet. Troll-Fabriken, Bots und Deepfakes manipulieren die Meinung der Leute.</p>
+                <p>Ich habe hier 10 brandneue Akten. Wir müssen sie prüfen, Muster erkennen und Faktencheck-Methoden anwenden (wie die Profis von <em>Correctiv</em> oder <em>Mimikama</em>).</p>
+                <button id="start-btn" class="btn-primary">Fallakte öffnen ➔</button>
+            </div>
+        </section>
+
+        <!-- Quiz / Investigation Section -->
+        <section class="quiz-section hidden" id="quiz-section">
+            <div class="akte-header">
+                <span id="akte-number">Akte 1/10</span>
+                <span id="akte-title">Der emotionale Köder</span>
+            </div>
+            
+            <div class="akte-content">
+                <div id="nova-dialog" class="dialog-box">Nova: "Schau dir diesen Post an..."</div>
+                
+                <!-- Visueller Beweis (Grafik / SVG wird über JS geladen) -->
+                <div id="evidence-container" class="evidence-box"></div>
+
+                <p id="question-text" class="question">Was fällt dir auf?</p>
+                
+                <!-- Antwortmöglichkeiten -->
+                <div id="options-container" class="options"></div>
+
+                <!-- Hier kommt der Lernblock nach der Antwort! -->
+                <div id="learning-block" class="learning-card hidden">
+                    <h4 id="learning-title">Lern-Fazit</h4>
+                    <p id="learning-text">Hier steht, was wir gelernt haben.</p>
+                    <button id="next-btn" class="btn-primary">Nächste Akte untersuchen</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Result Section -->
+        <section class="result-section hidden" id="result-section">
+            <h2>FALL ABGESCHLOSSEN!</h2>
+            <div class="certificate">
+                <h3>Zertifikat: Medien-Detektiv</h3>
+                <p>Du hast die Verbreitungswege verstanden, Bilder entlarvt und gelernt, wie Faktenchecker arbeiten. Nutze ab jetzt deinen <span class="highlight">#DetektivInstinkt</span> im echten Netz!</p>
+                <ul class="checklist">
+                    <li>✔️ Impressum & Quellen prüfen</li>
+                    <li>✔️ Bei Wut/Angst: Pause machen</li>
+                    <li>✔️ Bild-Rückwärtssuche nutzen</li>
+                </ul>
+            </div>
+            <button onclick="location.reload()" class="btn-secondary">Neue Fälle suchen</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
